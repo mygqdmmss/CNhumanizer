@@ -1,0 +1,4 @@
+interface:
+  display_name: "CNhumanizer 中文学术写作"
+  short_description: "理顺中文论文的句式、论证与引文衔接，保留作者原意和学术分寸"
+  default_prompt: "请用 $cnhumanizer 润色这篇中文论文，保留数据、引文和格式，让论述自然连贯、正式严谨。"
